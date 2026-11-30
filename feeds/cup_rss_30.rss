@@ -6,27 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 17:35:39 +0000</lastBuildDate>
-    <item>
-      <title>面向开集环境的去中心化联邦域泛化故障诊断方法</title>
-      <link>https://mp.weixin.qq.com/s/LKm2QRIvHkwQq1pAq1VQxw</link>
-      <pubDate>Mon, 16 Nov 2026 02:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【人才培养】人工智能学院获批2026年北京市高等教育学会面上课题立项</title>
-      <link>https://www.cup.edu.cn/cupai/xw/671e93e685e34e05884d4af171dd6c95.htm</link>
-      <pubDate>Tue, 17 Nov 2026 00:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DA-ECAN：面向多模态情感识别的双分支语音与大模型增强卷积特征学习及非对称融合</title>
-      <link>https://mp.weixin.qq.com/s/xcw5HMuL1d9vLHx1uz0XwQ</link>
-      <pubDate>Tue, 17 Nov 2026 00:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国石油大学（北京）人工智能2026年学术年会</title>
-      <link>https://www.cup.edu.cn/cupai/tzgg/97ce272efa2047fe959e39878781e49c.htm</link>
-      <pubDate>Tue, 17 Nov 2026 02:41:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 14:56:47 +0000</lastBuildDate>
     <item>
       <title>多尺度一致性扩散模型用于潜油电泵混合缺失模式下的多变量时间序列插补</title>
       <link>https://mp.weixin.qq.com/s/00YlkphWTzAk3TmuD4Kywg</link>
@@ -106,6 +86,26 @@
       <title>1</title>
       <link>https://www.cup.edu.cn/cupai/ewm/5247e2c5612748699e71f64a7fe6da16.htm</link>
       <pubDate>Fri, 27 Nov 2026 10:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LASER-NILM：基于局部激活合成的负荷分解模型优化</title>
+      <link>https://mp.weixin.qq.com/s/D-ZzLFxGCc-gJlNZUGhqnw</link>
+      <pubDate>Sat, 28 Nov 2026 01:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于Copula-Sobol方法的绿氢系统经济瓶颈识别与协调优化</title>
+      <link>https://mp.weixin.qq.com/s/u6fmcyHhqWWHYk8tz8pGWA</link>
+      <pubDate>Sun, 29 Nov 2026 01:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>潜油电泵流道沥青质沉积数值仿真及堵塞预测方法研究</title>
+      <link>https://mp.weixin.qq.com/s/qlTWRXQhpSAdr3lD37kVLw</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>人工智能学院11月青协志愿时长公示</title>
+      <link>https://www.cup.edu.cn/cupai/tzgg/bbb4d6dcf49e4b21b1812c997da84e72.htm</link>
+      <pubDate>Mon, 30 Nov 2026 01:10:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
