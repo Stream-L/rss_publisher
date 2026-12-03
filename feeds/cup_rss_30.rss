@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 03:28:51 +0000</lastBuildDate>
-    <item>
-      <title>一种基于多路径融合图卷积网络的无监督社区发现算法</title>
-      <link>https://mp.weixin.qq.com/s/Z94EtWZh44zQu-vJEp2zWg</link>
-      <pubDate>Thu, 19 Nov 2026 00:43:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 11:11:02 +0000</lastBuildDate>
     <item>
       <title>基于分支投票与层次激活的炼油装置异常推理</title>
       <link>https://mp.weixin.qq.com/s/2hjYAqhSnKpgLq1cBf9YWA</link>
@@ -106,6 +101,11 @@
       <title>赓续长征魂，奋进新征程——人工智能学院第一届“智言杯”主题演讲比赛圆满落幕</title>
       <link>https://mp.weixin.qq.com/s/x1paDGEC1DAFMhNSy6rhhg</link>
       <pubDate>Mon, 30 Nov 2026 08:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于统计的两阶段长尾声纳图像识别</title>
+      <link>https://mp.weixin.qq.com/s/p0lauJkaZ0sPWDavC2fSTA</link>
+      <pubDate>Thu, 03 Dec 2026 08:02:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
