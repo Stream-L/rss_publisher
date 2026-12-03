@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）信息化管理处 信息技术中心 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 06:45:08 +0000</lastBuildDate>
-    <item>
-      <title>一站式服务平台使用说明</title>
-      <link>https://www.cup.edu.cn/nic/ggfw/zhfw/yzsfwpt/yzsfwjs/9afbe789ef0a478f8c96eade98dcc06c.htm</link>
-      <pubDate>Thu, 15 Oct 2026 01:22:38 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 03:27:48 +0000</lastBuildDate>
     <item>
       <title>低代码平台</title>
       <link>https://www.cup.edu.cn/nic/ggfw/zhfw/yzsfwpt/yzssysm/c337aa11a1614bd7bece89f2ad2d9063.htm</link>
@@ -99,6 +94,11 @@
       <link>https://www.cup.edu.cn/news/sx/6b9149d2fc1044a6bea7a24db18a43de.htm</link>
       <description>11月25日，中石大召开2026年度AI赋能油气及新能源科研实践研讨会。学校信息化管理处处长庞飞、副处长吉莉，人工智能学院副院长朱丹丹、科学技术研究院副院长何杨烨及相关学院教师代表参会。</description>
       <pubDate>Tue, 01 Dec 2026 00:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>零信任使用说明 加折叠</title>
+      <link>https://www.cup.edu.cn/nic/ggfw/grfw/lxr/lxrsysm/5d72b67f48f94fbfb6668fc92846629d.htm</link>
+      <pubDate>Tue, 01 Dec 2026 01:22:00 +0000</pubDate>
     </item>
     <item>
       <title>中国石油大学（北京）零信任使用说明</title>
