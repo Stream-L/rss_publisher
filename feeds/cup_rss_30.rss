@@ -6,27 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 05:01:08 +0000</lastBuildDate>
-    <item>
-      <title>【学院头条】校长金衍讲授中石大人工智能通识课程“第一课”</title>
-      <link>https://www.cup.edu.cn/news/sx/7f0eefeea10e4d6ea58251e157c79b9f.htm</link>
-      <pubDate>Sat, 21 Nov 2026 01:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>二十届五中全会</title>
-      <link>https://www.cup.edu.cn/cupai/lbdt/94e7261240264812857f1bf6dd79b5a7.htm</link>
-      <pubDate>Mon, 23 Nov 2026 01:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>博士点</title>
-      <link>https://www.cup.edu.cn/cupai/lbdt/58c23059d03e4816b4fdc58836ed309a.htm</link>
-      <pubDate>Mon, 23 Nov 2026 01:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>基于Lyapunov区间经济模型预测控制算法的延迟工况高效钻探</title>
-      <link>https://mp.weixin.qq.com/s/9wrEdayhtf8RcZEkY-aG7A</link>
-      <pubDate>Mon, 23 Nov 2026 01:26:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 17:52:17 +0000</lastBuildDate>
     <item>
       <title>关于人工智能学院2026年“中石大学生最高荣誉奖”拟推荐人选的公示</title>
       <link>https://www.cup.edu.cn/cupai/tzgg/00d07665eec14274b26ec79eb3ac697a.htm</link>
@@ -68,6 +48,11 @@
       <pubDate>Fri, 27 Nov 2026 00:36:00 +0000</pubDate>
     </item>
     <item>
+      <title>【科研动态】我院联合申报项目入选国家能源局“人工智能+”能源试点项目清单</title>
+      <link>https://www.cup.edu.cn/cupai/xw/1bd57e9abd034c3c859823550306f79c.htm</link>
+      <pubDate>Fri, 27 Nov 2026 07:38:00 +0000</pubDate>
+    </item>
+    <item>
       <title>1</title>
       <link>https://www.cup.edu.cn/cupai/ewm/5247e2c5612748699e71f64a7fe6da16.htm</link>
       <pubDate>Fri, 27 Nov 2026 10:42:00 +0000</pubDate>
@@ -98,6 +83,16 @@
       <pubDate>Mon, 30 Nov 2026 08:01:00 +0000</pubDate>
     </item>
     <item>
+      <title>【人才培养】三尺讲台育桃李 薪火相传映初心 学院举办王智广教授荣休仪式</title>
+      <link>https://www.cup.edu.cn/cupai/xw/d5aa44b68a8e48e8b50237d24122a867.htm</link>
+      <pubDate>Tue, 01 Dec 2026 07:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【特刊】党建领航 抢抓机遇 智能强新</title>
+      <link>https://mp.weixin.qq.com/s/DMG9J3FSz4c3T9dDPfYTmQ</link>
+      <pubDate>Thu, 03 Dec 2026 07:25:00 +0000</pubDate>
+    </item>
+    <item>
       <title>基于统计的两阶段长尾声纳图像识别</title>
       <link>https://mp.weixin.qq.com/s/p0lauJkaZ0sPWDavC2fSTA</link>
       <pubDate>Thu, 03 Dec 2026 08:02:00 +0000</pubDate>
@@ -106,6 +101,11 @@
       <title>基于薄壁管内声波时差法的井下原位实时测距系统研究</title>
       <link>https://mp.weixin.qq.com/s/kvHnQR1s4bJqYjq8g72A1Q</link>
       <pubDate>Fri, 04 Dec 2026 03:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【学院头条】中国共产党中国石油大学（北京）人工智能学院党员大会胜利召开</title>
+      <link>https://mp.weixin.qq.com/s/CacZ7TQBPONUuNkSb2Tamw</link>
+      <pubDate>Fri, 04 Dec 2026 07:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
