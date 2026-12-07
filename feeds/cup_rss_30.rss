@@ -6,22 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 17:46:14 +0000</lastBuildDate>
-    <item>
-      <title>关于人工智能学院2026年“中石大学生最高荣誉奖”拟推荐人选的公示</title>
-      <link>https://www.cup.edu.cn/cupai/tzgg/00d07665eec14274b26ec79eb3ac697a.htm</link>
-      <pubDate>Mon, 23 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【人才培养】祝贺！2名人工智能学院博士生入选国家级青年人才培育计划！</title>
-      <link>https://www.cup.edu.cn/cupai/xw/d074090b6a1e4c66a56e965d64fd2dc2.htm</link>
-      <pubDate>Tue, 24 Nov 2026 00:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>基于身份与匿名凭证的车辆跨域充电隐私保护机制</title>
-      <link>https://mp.weixin.qq.com/s/hQBIoYM6VFzozY6hUdmaFw</link>
-      <pubDate>Tue, 24 Nov 2026 00:18:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 14:42:26 +0000</lastBuildDate>
     <item>
       <title>油气数据要素安全流通关键技术与发展趋势</title>
       <link>https://mp.weixin.qq.com/s/bj6AvHd5FF072OH5eyeeGw</link>
@@ -106,6 +91,21 @@
       <title>【学院头条】中国共产党中国石油大学（北京）人工智能学院党员大会胜利召开</title>
       <link>https://mp.weixin.qq.com/s/CacZ7TQBPONUuNkSb2Tamw</link>
       <pubDate>Fri, 04 Dec 2026 07:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>井漏失返工况下的环空动液面连续监测方法</title>
+      <link>https://mp.weixin.qq.com/s/oQ6DI5QYJs-9-M5Cd_MP7w</link>
+      <pubDate>Mon, 07 Dec 2026 01:58:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SDF4V：学习符号距离函数以估计原始三维点云的体积</title>
+      <link>https://mp.weixin.qq.com/s/MuqhrFUdY8r_ERAufglRew</link>
+      <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于CNN-LSTM的炼化污水处理智能优化决策研究</title>
+      <link>https://mp.weixin.qq.com/s/zofbUxbDVivZ3rADOEPHdA</link>
+      <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
