@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）理学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 21:16:37 +0000</lastBuildDate>
-    <item>
-      <title>理学院2026年“本博一体化”培养选拔录取名单公示</title>
-      <link>https://www.cup.edu.cn/science//yjsjy/yjsjx/9d7ae053422f4de7878e75c6a7158a64.htm</link>
-      <pubDate>Tue, 13 Oct 2026 05:31:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 17:40:14 +0000</lastBuildDate>
     <item>
       <title>理学院2026秋季学期确定发展对象人选的公示</title>
       <link>https://www.cup.edu.cn/science//tzgg/193cafa03d624bc7a16429d0407a5961.htm</link>
@@ -107,6 +102,11 @@
       <title>理学院组织教职工赴南昌井冈山开展红色研学活动</title>
       <link>https://www.cup.edu.cn/science//xyxw/d4ec69909e48465a8b655e0817e78b42.htm</link>
       <pubDate>Tue, 08 Dec 2026 09:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>结束巡察公告</title>
+      <link>https://www.cup.edu.cn/science//tzgg/99be4f5c9c9649aca57fdc5847a7c80a.htm</link>
+      <pubDate>Wed, 09 Dec 2026 08:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
