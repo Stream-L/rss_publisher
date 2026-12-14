@@ -6,17 +6,7 @@
     <description>中国石油大学（北京）理学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 00:42:59 +0000</lastBuildDate>
-    <item>
-      <title>关于巡察理学院党委的公告</title>
-      <link>https://www.cup.edu.cn/science//tzgg/07b374e2092542a5a7412dff4b8a44d3.htm</link>
-      <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>理学院2026年研究生第一批企业奖学金拟推荐人选公示</title>
-      <link>https://www.cup.edu.cn/science//xsgz/xkjs/1dfdef99b1a44c959877109968e36d90.htm</link>
-      <pubDate>Tue, 20 Oct 2026 09:55:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 20:26:48 +0000</lastBuildDate>
     <item>
       <title>理学院2026年本科生第一批社会赞助类奖学金拟推荐人选公示</title>
       <link>https://www.cup.edu.cn/science//xsgz/xkjs/e983cab716a84104bd6c6784c0c36dbd.htm</link>
@@ -107,6 +97,16 @@
       <title>理学院2026年硕士生导师公示</title>
       <link>https://www.cup.edu.cn/science//tzgg/f4df054b8a584fa682e739b33e6bbed2.htm</link>
       <pubDate>Thu, 10 Dec 2026 08:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027年理学院博士报考材料形式审查结果公示（第一批）</title>
+      <link>https://www.cup.edu.cn/science//tzgg/e1c44a94e17a4fe0b9f2970f429ae8a3.htm</link>
+      <pubDate>Mon, 14 Dec 2026 02:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2027年理学院博士报考材料形式审查结果公示（第一批）</title>
+      <link>https://www.cup.edu.cn/science//yjsjy/bss/04e1f28d8014422e8c36dc490c14c644.htm</link>
+      <pubDate>Mon, 14 Dec 2026 02:27:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
