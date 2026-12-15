@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）科学技术处 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 20:24:46 +0000</lastBuildDate>
-    <item>
-      <title>中石大联合主办中国工程院工程科学技术研讨会“深地能源原位环境基础研究设施（深地能源空间站）”暨第二届深地能源开发国际研讨会</title>
-      <link>https://www.cup.edu.cn/news/sx/cd819d247cdc45818501931bd90a7f25.htm</link>
-      <pubDate>Wed, 21 Oct 2026 12:41:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 06:23:32 +0000</lastBuildDate>
     <item>
       <title>中石大研发高性能钻头齿助力刷新准噶尔盆地超深井纪录</title>
       <link>https://www.cup.edu.cn/news/sx/8090759f0d9b42c2a259867644751d80.htm</link>
@@ -106,6 +101,11 @@
       <title>2026年度市场监管科研成果奖申报项目公示1</title>
       <link>http://www.cup.edu.cn/kjc/notice/gongshi/ab51961ccf9c4dc1b90f4881bde2aa30.htm</link>
       <pubDate>Mon, 14 Dec 2026 09:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年度四川省科学技术奖申报项目公示2</title>
+      <link>http://www.cup.edu.cn/kjc/notice/gongshi/82b7bdb7fcb646eab79edf49d7b52d18.htm</link>
+      <pubDate>Tue, 15 Dec 2026 03:31:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

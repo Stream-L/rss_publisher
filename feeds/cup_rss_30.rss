@@ -6,32 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 20:26:27 +0000</lastBuildDate>
-    <item>
-      <title>【科研动态】我院联合申报项目入选国家能源局“人工智能+”能源试点项目清单</title>
-      <link>https://www.cup.edu.cn/cupai/xw/1bd57e9abd034c3c859823550306f79c.htm</link>
-      <pubDate>Fri, 27 Nov 2026 07:38:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1</title>
-      <link>https://www.cup.edu.cn/cupai/ewm/5247e2c5612748699e71f64a7fe6da16.htm</link>
-      <pubDate>Fri, 27 Nov 2026 10:42:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LASER-NILM：基于局部激活合成的负荷分解模型优化</title>
-      <link>https://mp.weixin.qq.com/s/D-ZzLFxGCc-gJlNZUGhqnw</link>
-      <pubDate>Sat, 28 Nov 2026 01:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>基于Copula-Sobol方法的绿氢系统经济瓶颈识别与协调优化</title>
-      <link>https://mp.weixin.qq.com/s/u6fmcyHhqWWHYk8tz8pGWA</link>
-      <pubDate>Sun, 29 Nov 2026 01:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>潜油电泵流道沥青质沉积数值仿真及堵塞预测方法研究</title>
-      <link>https://mp.weixin.qq.com/s/qlTWRXQhpSAdr3lD37kVLw</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 06:40:31 +0000</lastBuildDate>
     <item>
       <title>人工智能学院11月青协志愿时长公示</title>
       <link>https://www.cup.edu.cn/cupai/tzgg/bbb4d6dcf49e4b21b1812c997da84e72.htm</link>
@@ -106,6 +81,31 @@
       <title>课程噪声增强关系推理长尾声纳图像识别</title>
       <link>https://mp.weixin.qq.com/s/AKqVkojOdDgNSqIIAdqiuQ</link>
       <pubDate>Fri, 11 Dec 2026 06:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>申屠俊杰</title>
+      <link>https://www.cup.edu.cn/cupai/szdw/jsml/f0e4a46e56d744bd91ee24c39f036774.htm</link>
+      <pubDate>Tue, 15 Dec 2026 02:13:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>王彦集</title>
+      <link>https://www.cup.edu.cn/cupai/szdw/jsml/b6ba804d7d52473aa081033eb720004f.htm</link>
+      <pubDate>Tue, 15 Dec 2026 02:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>高雯</title>
+      <link>https://www.cup.edu.cn/cupai/szdw/jsml/11a1d0ad013143f2b8ae61c3987af687.htm</link>
+      <pubDate>Tue, 15 Dec 2026 02:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>赵冬晔</title>
+      <link>https://www.cup.edu.cn/cupai/szdw/jsml/fabfbc0194c24dbb873b7621a062808d.htm</link>
+      <pubDate>Tue, 15 Dec 2026 02:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>人工智能学院专任教师及特聘科研人员招聘公告</title>
+      <link>https://www.cup.edu.cn/cupai/tzgg/f68a0d3e9d214f8aaad71c28a7f1f2c8.htm</link>
+      <pubDate>Tue, 15 Dec 2026 02:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
