@@ -6,17 +6,7 @@
     <description>中国石油大学（北京）理学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 15:44:21 +0000</lastBuildDate>
-    <item>
-      <title>理学院2027年接收推免生（直博生）拟录取结果公示</title>
-      <link>https://www.cup.edu.cn/science//yjsjy/yjsjx/78ded484eda043498773d917736a8812.htm</link>
-      <pubDate>Wed, 21 Oct 2026 03:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>理学院2026年石药奖学金拟推荐人选公示</title>
-      <link>https://www.cup.edu.cn/science//xsgz/xkjs/69cbe1786c43436baefec7f4e94c3276.htm</link>
-      <pubDate>Fri, 23 Oct 2026 01:52:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 10:23:31 +0000</lastBuildDate>
     <item>
       <title>学术报告</title>
       <link>https://www.cup.edu.cn/science//kxyj/xshd/0983499b27cd42f9809eb51a26bd4083.htm</link>
@@ -104,9 +94,19 @@
       <pubDate>Mon, 14 Dec 2026 02:27:00 +0000</pubDate>
     </item>
     <item>
+      <title>2026-2027学年春季学期理学院教师四节连排授课公示</title>
+      <link>https://www.cup.edu.cn/science//tzgg/a4b14f47adad42b4bef616660bf63709.htm</link>
+      <pubDate>Tue, 15 Dec 2026 06:43:00 +0000</pubDate>
+    </item>
+    <item>
       <title>理学院召开学风建设专题研讨会</title>
       <link>https://www.cup.edu.cn/science//xyxw/c3037060e09b4911852dde99db5d399c.htm</link>
       <pubDate>Tue, 15 Dec 2026 08:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>赵云鹏【讲师】</title>
+      <link>https://www.cup.edu.cn/science//szdw/yhx1/6cff6c7419d64a6aa39fa94689232698.htm</link>
+      <pubDate>Fri, 18 Dec 2026 00:48:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
