@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）理学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 15:43:06 +0000</lastBuildDate>
-    <item>
-      <title>学术报告</title>
-      <link>https://www.cup.edu.cn/science//kxyj/xshd/0983499b27cd42f9809eb51a26bd4083.htm</link>
-      <pubDate>Tue, 27 Oct 2026 02:49:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 10:14:22 +0000</lastBuildDate>
     <item>
       <title>学术报告</title>
       <link>https://www.cup.edu.cn/science//kxyj/xshd/6481001a02104c84908dd82f1f13faa2.htm</link>
@@ -107,6 +102,11 @@
       <title>赵云鹏【讲师】</title>
       <link>https://www.cup.edu.cn/science//szdw/yhx1/6cff6c7419d64a6aa39fa94689232698.htm</link>
       <pubDate>Fri, 18 Dec 2026 00:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>淬炼团干本领，彰显青春担当--我院团干部素质能力大赛圆满落幕</title>
+      <link>https://www.cup.edu.cn/science//xsgz/caf8c8ed1715464b84fb3642c543b766.htm</link>
+      <pubDate>Fri, 18 Dec 2026 10:22:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
