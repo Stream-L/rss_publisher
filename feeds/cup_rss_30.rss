@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 15:11:05 +0000</lastBuildDate>
-    <item>
-      <title>基于统计的两阶段长尾声纳图像识别</title>
-      <link>https://mp.weixin.qq.com/s/p0lauJkaZ0sPWDavC2fSTA</link>
-      <pubDate>Thu, 03 Dec 2026 08:02:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 18:47:54 +0000</lastBuildDate>
     <item>
       <title>基于薄壁管内声波时差法的井下原位实时测距系统研究</title>
       <link>https://mp.weixin.qq.com/s/kvHnQR1s4bJqYjq8g72A1Q</link>
@@ -106,6 +101,11 @@
       <title>人工智能学院2027年博士研究生报考材料形式审查结果公示（第一批）</title>
       <link>https://www.cup.edu.cn/cupai/tzgg/c4167c3bfbb8482ca407bd7ebbf2db9b.htm</link>
       <pubDate>Fri, 18 Dec 2026 10:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>多小波注意力与多专家反馈驱动的可解释齿轮箱故障诊断方法</title>
+      <link>https://mp.weixin.qq.com/s/nTq6NlS6MJZ6JBWvAM8KZw</link>
+      <pubDate>Mon, 21 Dec 2026 01:42:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
