@@ -6,22 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 18:47:54 +0000</lastBuildDate>
-    <item>
-      <title>基于薄壁管内声波时差法的井下原位实时测距系统研究</title>
-      <link>https://mp.weixin.qq.com/s/kvHnQR1s4bJqYjq8g72A1Q</link>
-      <pubDate>Fri, 04 Dec 2026 03:21:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【学院头条】中国共产党中国石油大学（北京）人工智能学院党员大会胜利召开</title>
-      <link>https://mp.weixin.qq.com/s/CacZ7TQBPONUuNkSb2Tamw</link>
-      <pubDate>Fri, 04 Dec 2026 07:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>井漏失返工况下的环空动液面连续监测方法</title>
-      <link>https://mp.weixin.qq.com/s/oQ6DI5QYJs-9-M5Cd_MP7w</link>
-      <pubDate>Mon, 07 Dec 2026 01:58:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 11:01:33 +0000</lastBuildDate>
     <item>
       <title>SDF4V：学习符号距离函数以估计原始三维点云的体积</title>
       <link>https://mp.weixin.qq.com/s/MuqhrFUdY8r_ERAufglRew</link>
@@ -83,6 +68,16 @@
       <pubDate>Tue, 15 Dec 2026 02:29:00 +0000</pubDate>
     </item>
     <item>
+      <title>【科研动态】人工智能学院教师获批3项海南省自然科学基金项目</title>
+      <link>https://www.cup.edu.cn/cupai/xw/1eb9ca46fe11471a94c56e73f9709ec5.htm</link>
+      <pubDate>Tue, 15 Dec 2026 09:08:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【学科动态】我院教师李承阳入选中国指挥与控制学会2026年度青年人才托举工程</title>
+      <link>https://www.cup.edu.cn/cupai/xw/ba1c276bee5e4e4d980632a64aebd767.htm</link>
+      <pubDate>Tue, 15 Dec 2026 09:20:00 +0000</pubDate>
+    </item>
+    <item>
       <title>陆帅</title>
       <link>https://www.cup.edu.cn/cupai/szdw/jsml/9c85b024ed9648ca9e79dc8cfadc9623.htm</link>
       <pubDate>Thu, 17 Dec 2026 10:04:00 +0000</pubDate>
@@ -106,6 +101,11 @@
       <title>多小波注意力与多专家反馈驱动的可解释齿轮箱故障诊断方法</title>
       <link>https://mp.weixin.qq.com/s/nTq6NlS6MJZ6JBWvAM8KZw</link>
       <pubDate>Mon, 21 Dec 2026 01:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CCS/CCUS项目地质封存项目监测与安全评价：多场景案例比较与证据驱动决策框架</title>
+      <link>https://mp.weixin.qq.com/s/KvBrkxuFt1c8Xxn7hJTc6Q</link>
+      <pubDate>Tue, 22 Dec 2026 00:06:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
