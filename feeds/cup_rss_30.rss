@@ -6,22 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 16:36:19 +0000</lastBuildDate>
-    <item>
-      <title>SDF4V：学习符号距离函数以估计原始三维点云的体积</title>
-      <link>https://mp.weixin.qq.com/s/MuqhrFUdY8r_ERAufglRew</link>
-      <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>基于CNN-LSTM的炼化污水处理智能优化决策研究</title>
-      <link>https://mp.weixin.qq.com/s/zofbUxbDVivZ3rADOEPHdA</link>
-      <pubDate>Mon, 07 Dec 2026 01:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>深水气田井群协同配产强化学习优化方法</title>
-      <link>https://mp.weixin.qq.com/s/tku0XEa2Vi-TqeaRKyJ5lg</link>
-      <pubDate>Tue, 08 Dec 2026 00:49:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 11:11:13 +0000</lastBuildDate>
     <item>
       <title>面向海上钻井设计的证据可追溯知识抽取与复用研究</title>
       <link>https://mp.weixin.qq.com/s/dgbgiYHzNxK5SNWeDjGzfQ</link>
@@ -98,6 +83,11 @@
       <pubDate>Fri, 18 Dec 2026 10:01:00 +0000</pubDate>
     </item>
     <item>
+      <title>【思政动态】中石大人工智能学院“四个聚焦”领航新生学涯发展</title>
+      <link>https://www.cup.edu.cn/news/sx/43a4e56007da43149acef5af8915e4dd.htm</link>
+      <pubDate>Mon, 21 Dec 2026 00:24:00 +0000</pubDate>
+    </item>
+    <item>
       <title>多小波注意力与多专家反馈驱动的可解释齿轮箱故障诊断方法</title>
       <link>https://mp.weixin.qq.com/s/nTq6NlS6MJZ6JBWvAM8KZw</link>
       <pubDate>Mon, 21 Dec 2026 01:42:00 +0000</pubDate>
@@ -106,6 +96,16 @@
       <title>CCS/CCUS项目地质封存项目监测与安全评价：多场景案例比较与证据驱动决策框架</title>
       <link>https://mp.weixin.qq.com/s/KvBrkxuFt1c8Xxn7hJTc6Q</link>
       <pubDate>Tue, 22 Dec 2026 00:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>煤层气井井底流压波动形成机理与排采制度优化</title>
+      <link>https://mp.weixin.qq.com/s/LBJq_SsocOx1IFgU2CuQ3Q</link>
+      <pubDate>Wed, 23 Dec 2026 00:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于贝叶斯深度神经网络的抽油泵间隙漏失仿真研究</title>
+      <link>https://mp.weixin.qq.com/s/6MWz83REqaB2dtle4QyQjg</link>
+      <pubDate>Wed, 23 Dec 2026 00:24:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
