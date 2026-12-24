@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 16:27:26 +0000</lastBuildDate>
-    <item>
-      <title>面向海上钻井设计的证据可追溯知识抽取与复用研究</title>
-      <link>https://mp.weixin.qq.com/s/dgbgiYHzNxK5SNWeDjGzfQ</link>
-      <pubDate>Tue, 08 Dec 2026 00:49:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 11:12:11 +0000</lastBuildDate>
     <item>
       <title>基于薄壁管内声波时差法的井下原位实时测距系统研究</title>
       <link>https://mp.weixin.qq.com/s/h3sQvDot7uqXE52mgmJX0Q</link>
@@ -106,6 +101,11 @@
       <title>基于贝叶斯深度神经网络的抽油泵间隙漏失仿真研究</title>
       <link>https://mp.weixin.qq.com/s/6MWz83REqaB2dtle4QyQjg</link>
       <pubDate>Wed, 23 Dec 2026 00:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>多级回压激励下的实时孔隙压力双重反演方法</title>
+      <link>https://mp.weixin.qq.com/s/rMGl53VVq0eKKI3ZCFD2sQ</link>
+      <pubDate>Thu, 24 Dec 2026 00:36:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

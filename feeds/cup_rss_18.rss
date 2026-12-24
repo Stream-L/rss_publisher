@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）信息化管理处 信息技术中心 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 16:26:31 +0000</lastBuildDate>
-    <item>
-      <title>常见问题</title>
-      <link>https://www.cup.edu.cn/nic/ggfw/zhfw/yzsfwpt/yzscjwt/0582b3d03a2d48cf989e15865ce36e85.htm</link>
-      <pubDate>Thu, 15 Oct 2026 01:24:46 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 11:11:13 +0000</lastBuildDate>
     <item>
       <title>【安全风险通告】微软补丁日安全通告|10 月份</title>
       <link>https://www.cup.edu.cn/nic/wlaq/61ce904e962a4e479175b63cf4a23db5.htm</link>
@@ -109,6 +104,11 @@
       <title>信息化管理处组织召开2027年信息化项目立项论证会</title>
       <link>https://www.cup.edu.cn/nic/xwdt/4d0d34b0ecd049c285e6621f68cb261b.htm</link>
       <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>关于2027年3月份全国计算机等级考试报名的通知</title>
+      <link>https://www.cup.edu.cn/nic/tzgg/e0d98602206e4d6f8e63bc700d411192.htm</link>
+      <pubDate>Thu, 24 Dec 2026 06:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
