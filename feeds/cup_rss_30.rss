@@ -6,17 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 15:59:58 +0000</lastBuildDate>
-    <item>
-      <title>申屠俊杰</title>
-      <link>https://www.cup.edu.cn/cupai/szdw/jsml/f0e4a46e56d744bd91ee24c39f036774.htm</link>
-      <pubDate>Tue, 15 Dec 2026 02:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>王彦集</title>
-      <link>https://www.cup.edu.cn/cupai/szdw/jsml/b6ba804d7d52473aa081033eb720004f.htm</link>
-      <pubDate>Tue, 15 Dec 2026 02:16:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 12:50:00 +0000</lastBuildDate>
     <item>
       <title>高雯</title>
       <link>https://www.cup.edu.cn/cupai/szdw/jsml/11a1d0ad013143f2b8ae61c3987af687.htm</link>
@@ -106,6 +96,16 @@
       <title>关于2027届毕业生杨奥楠等3人违约的公示</title>
       <link>https://www.cup.edu.cn/cupai/tzgg/b5ac5f89757447ecbaa121a1fd42df93.htm</link>
       <pubDate>Fri, 25 Dec 2026 08:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>多震源混采系统双重约束激发编码设计</title>
+      <link>https://mp.weixin.qq.com/s/YxZvd_iknuhQQsS69CoH7w</link>
+      <pubDate>Mon, 28 Dec 2026 01:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>High-resolution volcanic tremor localization via MLE-based iterative peeling interferometry</title>
+      <link>https://mp.weixin.qq.com/s/E129Z6wnWtyjzGDjMlV2aA</link>
+      <pubDate>Mon, 28 Dec 2026 01:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
