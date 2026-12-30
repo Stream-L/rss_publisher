@@ -6,17 +6,7 @@
     <description>中国石油大学（北京）信息化管理处 信息技术中心 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 17:02:14 +0000</lastBuildDate>
-    <item>
-      <title>【安全风险通告】微软补丁日安全通告|10 月份</title>
-      <link>https://www.cup.edu.cn/nic/wlaq/61ce904e962a4e479175b63cf4a23db5.htm</link>
-      <pubDate>Fri, 16 Oct 2026 01:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>信息化管理处工会组织开展昌平公园“健步走”活动</title>
-      <link>https://www.cup.edu.cn/nic/djgh/421db2508b504ec0bb16a894b7328823.htm</link>
-      <pubDate>Fri, 16 Oct 2026 06:11:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 11:33:46 +0000</lastBuildDate>
     <item>
       <title>信息化管理处工会组织开展昌平公园“健步走”活动</title>
       <link>https://www.cup.edu.cn/nic/djgh/421db2508b504ec0bb16a894b7328823.htm</link>
@@ -109,6 +99,16 @@
       <title>关于2027年3月份全国计算机等级考试报名的通知</title>
       <link>https://www.cup.edu.cn/nic/tzgg/e0d98602206e4d6f8e63bc700d411192.htm</link>
       <pubDate>Thu, 24 Dec 2026 06:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI广场介绍</title>
+      <link>https://www.cup.edu.cn/nic/ggfw/grfw/AIgc/AIgcfwjs/d58f9186cfd74490bff05a4d8f16d864.htm</link>
+      <pubDate>Wed, 30 Dec 2026 01:52:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>ai广场</title>
+      <link>https://www.cup.edu.cn/nic/ggfw/grfw/AIgc/AIgcsysm/48daa4f8e510459786214259d87aa677.htm</link>
+      <pubDate>Wed, 30 Dec 2026 01:53:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 17:03:00 +0000</lastBuildDate>
-    <item>
-      <title>人工智能学院专任教师及特聘科研人员招聘公告</title>
-      <link>https://www.cup.edu.cn/cupai/tzgg/f68a0d3e9d214f8aaad71c28a7f1f2c8.htm</link>
-      <pubDate>Tue, 15 Dec 2026 02:29:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 11:34:37 +0000</lastBuildDate>
     <item>
       <title>【科研动态】人工智能学院教师获批3项海南省自然科学基金项目</title>
       <link>https://www.cup.edu.cn/cupai/xw/1eb9ca46fe11471a94c56e73f9709ec5.htm</link>
@@ -106,6 +101,11 @@
       <title>基于H−/H∞观测器与共形预测的多区域电力系统中虚假数据注入攻击检测</title>
       <link>https://mp.weixin.qq.com/s/BE0Pm7MzqzAupn3z91-5fg</link>
       <pubDate>Tue, 29 Dec 2026 01:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>基于拟合法与改进URLOST的抽油机井示功图工况诊断模型研究</title>
+      <link>https://mp.weixin.qq.com/s/M0vLLrJ9yA2kNwLLuYU0kw</link>
+      <pubDate>Wed, 30 Dec 2026 00:35:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
