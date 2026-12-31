@@ -6,17 +6,7 @@
     <description>中国石油大学（北京）人工智能学院 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 16:55:26 +0000</lastBuildDate>
-    <item>
-      <title>【科研动态】人工智能学院教师获批3项海南省自然科学基金项目</title>
-      <link>https://www.cup.edu.cn/cupai/xw/1eb9ca46fe11471a94c56e73f9709ec5.htm</link>
-      <pubDate>Tue, 15 Dec 2026 09:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【学科动态】我院教师李承阳入选中国指挥与控制学会2026年度青年人才托举工程</title>
-      <link>https://www.cup.edu.cn/cupai/xw/ba1c276bee5e4e4d980632a64aebd767.htm</link>
-      <pubDate>Tue, 15 Dec 2026 09:20:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 11:57:18 +0000</lastBuildDate>
     <item>
       <title>陆帅</title>
       <link>https://www.cup.edu.cn/cupai/szdw/jsml/9c85b024ed9648ca9e79dc8cfadc9623.htm</link>
@@ -106,6 +96,16 @@
       <title>基于拟合法与改进URLOST的抽油机井示功图工况诊断模型研究</title>
       <link>https://mp.weixin.qq.com/s/M0vLLrJ9yA2kNwLLuYU0kw</link>
       <pubDate>Wed, 30 Dec 2026 00:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Co-Optimization Qubit Mapping Algorithm via Two-Stage Search and Bidirectional Look</title>
+      <link>https://mp.weixin.qq.com/s/PnLQHrCnvFYo_bvNk047Xw</link>
+      <pubDate>Thu, 31 Dec 2026 09:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Efficient Iterative Algorithm for Qubit Mapping Via Layer-Weight Assignment and Search Space Reduction</title>
+      <link>https://mp.weixin.qq.com/s/YDPzPaW7Zc36uJxbhp52gg</link>
+      <pubDate>Thu, 31 Dec 2026 09:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

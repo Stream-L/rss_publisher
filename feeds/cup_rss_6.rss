@@ -6,12 +6,7 @@
     <description>中国石油大学（北京）教务处 公告个人转发</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 16:53:43 +0000</lastBuildDate>
-    <item>
-      <title>关于公示2026年北京高校本科教学项目推荐结果的通知</title>
-      <link>http://www.cup.edu.cn/jwc/jxyj1/077ab33af8d947b49741667b5efef9bd.blk.htm</link>
-      <pubDate>Wed, 18 Nov 2026 06:32:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 11:55:46 +0000</lastBuildDate>
     <item>
       <title>中石大两个专业接受中国工程教育专业认证专家组现场考查</title>
       <link>https://www.cup.edu.cn/news/sx/203f9a0b80ae45da8c8ad6c6de504fb2.htm</link>
@@ -106,6 +101,11 @@
       <title>关于统一延后2026-2027学年春季学期正选选课的通知</title>
       <link>http://www.cup.edu.cn/jwc/jwtz/e03194d494da45839c296e419675603e.htm</link>
       <pubDate>Wed, 30 Dec 2026 05:04:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>关于2026-2027学年春季学期选课时间调整通知</title>
+      <link>http://www.cup.edu.cn/jwc/jxjs/Ttrends/5408a65dc0e64bd9b0b2cc0876327891.blk.htm</link>
+      <pubDate>Thu, 31 Dec 2026 02:27:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
